@@ -1,0 +1,73 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Aegis.Cli/1.0.0": {
+        "dependencies": {
+          "Aegis.Audit": "1.0.0",
+          "Aegis.Core": "1.0.0",
+          "Aegis.Rules": "1.0.0"
+        },
+        "runtime": {
+          "Aegis.Cli.dll": {}
+        }
+      },
+      "Aegis.Audit/1.0.0": {
+        "dependencies": {
+          "Aegis.Core": "1.0.0"
+        },
+        "runtime": {
+          "Aegis.Audit.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Aegis.Core/1.0.0": {
+        "runtime": {
+          "Aegis.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Aegis.Rules/1.0.0": {
+        "dependencies": {
+          "Aegis.Core": "1.0.0"
+        },
+        "runtime": {
+          "Aegis.Rules.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Aegis.Cli/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Aegis.Audit/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Aegis.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Aegis.Rules/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

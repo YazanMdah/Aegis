@@ -1,0 +1,200 @@
+2026-03-08 15:42:20 | User=Alice | Role=Employee | Action=Enter | Zone=Office | Decision=Deny
+2026-03-08 11:11:38 | User=Roy | Role=Employee | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 01:57:33 | User=Yazan | Role=CEO | Action=Enter | Zone=Meeting Hall | Decision=Allow
+2026-03-08 18:40:03 | User=Ben | Role=SecurityManager | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 20:54:02 | User=Zoey | Role=ProductManager | Action=Enter | Zone=Meeting Hall | Decision=Deny
+2026-03-08 23:38:54 | User=Zoey | Role=ProductManager | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 09:16:30 | User=Roy | Role=Employee | Action=Enter | Zone=Office | Decision=Deny
+2026-03-08 10:51:08 | User=Ben | Role=SecurityManager | Action=Enter | Zone=Office | Decision=Deny
+2026-03-08 19:10:38 | User=Yazan | Role=CEO | Action=Enter | Zone=Meeting Hall | Decision=Allow
+2026-03-08 17:18:24 | User=Shon | Role=Employee | Action=Enter | Zone=Office | Decision=Deny
+2026-03-08 14:19:25 | User=Yazan | Role=CEO | Action=Enter | Zone=Vault | Decision=Allow
+2026-03-08 02:24:41 | User=Alice | Role=Employee | Action=Enter | Zone=Office | Decision=Deny
+2026-03-08 16:04:00 | User=Roy | Role=Employee | Action=Enter | Zone=Meeting Hall | Decision=Deny
+2026-03-08 01:21:20 | User=Shon | Role=Employee | Action=Enter | Zone=Office | Decision=Deny
+2026-03-08 10:26:31 | User=Alice | Role=Employee | Action=Enter | Zone=Vault | Decision=Deny
+2026-03-08 11:39:55 | User=Yazan | Role=CEO | Action=Enter | Zone=Vault | Decision=Allow
+2026-03-08 19:31:05 | User=Zoey | Role=ProductManager | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 03:06:59 | User=Ben | Role=SecurityManager | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 10:02:01 | User=Yazan | Role=CEO | Action=Enter | Zone=Vault | Decision=Allow
+2026-03-08 16:15:45 | User=Shon | Role=Employee | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 15:59:44 | User=Ben | Role=SecurityManager | Action=Enter | Zone=Vault | Decision=Deny
+2026-03-08 19:28:09 | User=Alice | Role=Employee | Action=Enter | Zone=Vault | Decision=Deny
+2026-03-08 14:54:49 | User=Roy | Role=Employee | Action=Enter | Zone=Office | Decision=Deny
+2026-03-08 09:44:29 | User=Roy | Role=Employee | Action=Enter | Zone=Meeting Hall | Decision=Deny
+2026-03-08 21:18:24 | User=Ben | Role=SecurityManager | Action=Enter | Zone=Meeting Hall | Decision=Deny
+2026-03-08 13:43:02 | User=Alice | Role=Employee | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 06:31:03 | User=Yazan | Role=CEO | Action=Enter | Zone=Meeting Hall | Decision=Allow
+2026-03-08 17:27:40 | User=Roy | Role=Employee | Action=Enter | Zone=Office | Decision=Deny
+2026-03-08 02:21:07 | User=Ben | Role=SecurityManager | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 04:51:15 | User=Ben | Role=SecurityManager | Action=Enter | Zone=Meeting Hall | Decision=Deny
+2026-03-08 10:35:34 | User=Shon | Role=Employee | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 08:05:17 | User=Zoey | Role=ProductManager | Action=Enter | Zone=Office | Decision=Deny
+2026-03-08 11:26:40 | User=Yazan | Role=CEO | Action=Enter | Zone=Meeting Hall | Decision=Allow
+2026-03-08 15:42:47 | User=Zoey | Role=ProductManager | Action=Enter | Zone=Meeting Hall | Decision=Deny
+2026-03-08 12:46:51 | User=Roy | Role=Employee | Action=Enter | Zone=Vault | Decision=Deny
+2026-03-08 04:56:34 | User=Ben | Role=SecurityManager | Action=Enter | Zone=Meeting Hall | Decision=Deny
+2026-03-08 10:11:09 | User=Shon | Role=Employee | Action=Enter | Zone=Vault | Decision=Deny
+2026-03-08 04:33:37 | User=Roy | Role=Employee | Action=Enter | Zone=Vault | Decision=Deny
+2026-03-08 11:48:54 | User=Shon | Role=Employee | Action=Enter | Zone=Meeting Hall | Decision=Deny
+2026-03-08 06:03:56 | User=Yazan | Role=CEO | Action=Enter | Zone=Office | Decision=Allow
+2026-03-08 02:57:11 | User=Roy | Role=Employee | Action=Enter | Zone=Vault | Decision=Deny
+2026-03-08 08:42:46 | User=Roy | Role=Employee | Action=Enter | Zone=Office | Decision=Deny
+2026-03-08 03:30:31 | User=Roy | Role=Employee | Action=Enter | Zone=Meeting Hall | Decision=Deny
+2026-03-08 21:54:37 | User=Shon | Role=Employee | Action=Enter | Zone=Vault | Decision=Deny
+2026-03-08 05:54:23 | User=Shon | Role=Employee | Action=Enter | Zone=Office | Decision=Deny
+2026-03-08 12:53:27 | User=Alice | Role=Employee | Action=Enter | Zone=Meeting Hall | Decision=Deny
+2026-03-08 09:12:34 | User=Alice | Role=Employee | Action=Enter | Zone=Vault | Decision=Deny
+2026-03-08 15:03:32 | User=Roy | Role=Employee | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 20:01:45 | User=Zoey | Role=ProductManager | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 14:33:45 | User=Alice | Role=Employee | Action=Enter | Zone=Vault | Decision=Deny
+2026-03-08 03:54:04 | User=Shon | Role=Employee | Action=Enter | Zone=Vault | Decision=Deny
+2026-03-08 20:01:19 | User=Yazan | Role=CEO | Action=Enter | Zone=Office | Decision=Allow
+2026-03-08 03:44:50 | User=Ben | Role=SecurityManager | Action=Enter | Zone=Meeting Hall | Decision=Deny
+2026-03-08 14:28:30 | User=Yazan | Role=CEO | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 14:06:37 | User=Roy | Role=Employee | Action=Enter | Zone=Vault | Decision=Deny
+2026-03-08 04:08:43 | User=Zoey | Role=ProductManager | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 19:31:07 | User=Zoey | Role=ProductManager | Action=Enter | Zone=Vault | Decision=Deny
+2026-03-08 10:27:25 | User=Shon | Role=Employee | Action=Enter | Zone=Vault | Decision=Deny
+2026-03-08 10:54:24 | User=Shon | Role=Employee | Action=Enter | Zone=Office | Decision=Deny
+2026-03-08 12:14:25 | User=Zoey | Role=ProductManager | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 03:45:45 | User=Shon | Role=Employee | Action=Enter | Zone=Meeting Hall | Decision=Deny
+2026-03-08 09:37:37 | User=Yazan | Role=CEO | Action=Enter | Zone=Meeting Hall | Decision=Allow
+2026-03-08 23:08:27 | User=Yazan | Role=CEO | Action=Enter | Zone=Meeting Hall | Decision=Allow
+2026-03-08 20:42:47 | User=Ben | Role=SecurityManager | Action=Enter | Zone=Office | Decision=Deny
+2026-03-08 05:00:13 | User=Shon | Role=Employee | Action=Enter | Zone=Office | Decision=Deny
+2026-03-08 21:06:14 | User=Zoey | Role=ProductManager | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 18:22:15 | User=Roy | Role=Employee | Action=Enter | Zone=Vault | Decision=Deny
+2026-03-08 22:12:12 | User=Shon | Role=Employee | Action=Enter | Zone=Office | Decision=Deny
+2026-03-08 13:35:03 | User=Roy | Role=Employee | Action=Enter | Zone=Office | Decision=Deny
+2026-03-08 13:37:16 | User=Alice | Role=Employee | Action=Enter | Zone=Office | Decision=Deny
+2026-03-08 23:34:08 | User=Roy | Role=Employee | Action=Enter | Zone=Office | Decision=Deny
+2026-03-08 09:34:36 | User=Yazan | Role=CEO | Action=Enter | Zone=Meeting Hall | Decision=Allow
+2026-03-08 01:50:09 | User=Shon | Role=Employee | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 20:35:36 | User=Roy | Role=Employee | Action=Enter | Zone=Vault | Decision=Deny
+2026-03-08 09:25:35 | User=Yazan | Role=CEO | Action=Enter | Zone=Meeting Hall | Decision=Allow
+2026-03-08 03:54:28 | User=Alice | Role=Employee | Action=Enter | Zone=Vault | Decision=Deny
+2026-03-08 08:44:06 | User=Alice | Role=Employee | Action=Enter | Zone=Meeting Hall | Decision=Deny
+2026-03-08 06:06:37 | User=Zoey | Role=ProductManager | Action=Enter | Zone=Vault | Decision=Deny
+2026-03-08 19:50:57 | User=Alice | Role=Employee | Action=Enter | Zone=Office | Decision=Deny
+2026-03-08 07:53:14 | User=Alice | Role=Employee | Action=Enter | Zone=Meeting Hall | Decision=Deny
+2026-03-08 20:49:24 | User=Roy | Role=Employee | Action=Enter | Zone=Vault | Decision=Deny
+2026-03-08 20:57:33 | User=Alice | Role=Employee | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 21:50:35 | User=Ben | Role=SecurityManager | Action=Enter | Zone=Office | Decision=Deny
+2026-03-08 08:16:27 | User=Ben | Role=SecurityManager | Action=Enter | Zone=Meeting Hall | Decision=Deny
+2026-03-08 23:45:37 | User=Roy | Role=Employee | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 09:02:49 | User=Ben | Role=SecurityManager | Action=Enter | Zone=Meeting Hall | Decision=Deny
+2026-03-08 15:53:41 | User=Shon | Role=Employee | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 20:43:34 | User=Alice | Role=Employee | Action=Enter | Zone=Office | Decision=Deny
+2026-03-08 17:31:46 | User=Roy | Role=Employee | Action=Enter | Zone=Vault | Decision=Deny
+2026-03-08 05:19:38 | User=Shon | Role=Employee | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 08:17:13 | User=Ben | Role=SecurityManager | Action=Enter | Zone=Meeting Hall | Decision=Deny
+2026-03-08 14:19:00 | User=Zoey | Role=ProductManager | Action=Enter | Zone=Meeting Hall | Decision=Deny
+2026-03-08 07:14:56 | User=Ben | Role=SecurityManager | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 21:16:49 | User=Shon | Role=Employee | Action=Enter | Zone=Office | Decision=Deny
+2026-03-08 10:37:50 | User=Yazan | Role=CEO | Action=Enter | Zone=Meeting Hall | Decision=Allow
+2026-03-08 11:44:32 | User=Ben | Role=SecurityManager | Action=Enter | Zone=Vault | Decision=Deny
+2026-03-08 02:12:05 | User=Ben | Role=SecurityManager | Action=Enter | Zone=Vault | Decision=Deny
+2026-03-08 22:38:23 | User=Roy | Role=Employee | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 04:13:20 | User=Roy | Role=Employee | Action=Enter | Zone=Vault | Decision=Deny
+2026-03-08 18:17:57 | User=Yazan | Role=CEO | Action=Enter | Zone=Vault | Decision=Allow
+2026-03-08 05:49:42 | User=Shon | Role=Employee | Action=Enter | Zone=Meeting Hall | Decision=Deny
+2026-03-08 15:33:37 | User=Yazan | Role=CEO | Action=Enter | Zone=Vault | Decision=Allow
+2026-03-08 10:19:20 | User=Zoey | Role=ProductManager | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 16:32:30 | User=Zoey | Role=ProductManager | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 03:25:25 | User=Roy | Role=Employee | Action=Enter | Zone=Vault | Decision=Deny
+2026-03-08 05:05:03 | User=Shon | Role=Employee | Action=Enter | Zone=Meeting Hall | Decision=Deny
+2026-03-08 03:14:55 | User=Ben | Role=SecurityManager | Action=Enter | Zone=Meeting Hall | Decision=Deny
+2026-03-08 03:50:30 | User=Yazan | Role=CEO | Action=Enter | Zone=Meeting Hall | Decision=Allow
+2026-03-08 23:12:41 | User=Yazan | Role=CEO | Action=Enter | Zone=Meeting Hall | Decision=Allow
+2026-03-08 20:03:20 | User=Alice | Role=Employee | Action=Enter | Zone=Office | Decision=Deny
+2026-03-08 19:06:43 | User=Zoey | Role=ProductManager | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 10:10:47 | User=Alice | Role=Employee | Action=Enter | Zone=Vault | Decision=Deny
+2026-03-08 05:18:20 | User=Shon | Role=Employee | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 05:16:23 | User=Ben | Role=SecurityManager | Action=Enter | Zone=Office | Decision=Deny
+2026-03-08 06:53:32 | User=Zoey | Role=ProductManager | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 08:39:50 | User=Roy | Role=Employee | Action=Enter | Zone=Meeting Hall | Decision=Deny
+2026-03-08 00:14:21 | User=Zoey | Role=ProductManager | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 02:20:07 | User=Ben | Role=SecurityManager | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 12:17:14 | User=Shon | Role=Employee | Action=Enter | Zone=Meeting Hall | Decision=Deny
+2026-03-08 04:54:34 | User=Roy | Role=Employee | Action=Enter | Zone=Office | Decision=Deny
+2026-03-08 01:57:37 | User=Alice | Role=Employee | Action=Enter | Zone=Office | Decision=Deny
+2026-03-08 08:13:50 | User=Yazan | Role=CEO | Action=Enter | Zone=Meeting Hall | Decision=Allow
+2026-03-08 11:23:49 | User=Alice | Role=Employee | Action=Enter | Zone=Meeting Hall | Decision=Deny
+2026-03-08 01:30:55 | User=Shon | Role=Employee | Action=Enter | Zone=Office | Decision=Deny
+2026-03-08 10:25:47 | User=Zoey | Role=ProductManager | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 05:02:25 | User=Zoey | Role=ProductManager | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 22:04:25 | User=Alice | Role=Employee | Action=Enter | Zone=Vault | Decision=Deny
+2026-03-08 14:21:25 | User=Roy | Role=Employee | Action=Enter | Zone=Meeting Hall | Decision=Deny
+2026-03-08 09:50:42 | User=Zoey | Role=ProductManager | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 17:44:57 | User=Alice | Role=Employee | Action=Enter | Zone=Vault | Decision=Deny
+2026-03-08 15:02:36 | User=Alice | Role=Employee | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 13:43:30 | User=Roy | Role=Employee | Action=Enter | Zone=Vault | Decision=Deny
+2026-03-08 19:04:37 | User=Ben | Role=SecurityManager | Action=Enter | Zone=Meeting Hall | Decision=Deny
+2026-03-08 13:06:22 | User=Ben | Role=SecurityManager | Action=Enter | Zone=Meeting Hall | Decision=Deny
+2026-03-08 15:20:27 | User=Shon | Role=Employee | Action=Enter | Zone=Vault | Decision=Deny
+2026-03-08 03:44:44 | User=Roy | Role=Employee | Action=Enter | Zone=Office | Decision=Deny
+2026-03-08 20:01:45 | User=Yazan | Role=CEO | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 19:58:24 | User=Zoey | Role=ProductManager | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 17:38:45 | User=Yazan | Role=CEO | Action=Enter | Zone=Vault | Decision=Allow
+2026-03-08 08:22:11 | User=Zoey | Role=ProductManager | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 09:38:42 | User=Yazan | Role=CEO | Action=Enter | Zone=Vault | Decision=Allow
+2026-03-08 06:12:33 | User=Shon | Role=Employee | Action=Enter | Zone=Meeting Hall | Decision=Deny
+2026-03-08 01:15:48 | User=Ben | Role=SecurityManager | Action=Enter | Zone=Meeting Hall | Decision=Deny
+2026-03-08 20:39:36 | User=Roy | Role=Employee | Action=Enter | Zone=Vault | Decision=Deny
+2026-03-08 06:23:43 | User=Roy | Role=Employee | Action=Enter | Zone=Office | Decision=Deny
+2026-03-08 13:05:45 | User=Zoey | Role=ProductManager | Action=Enter | Zone=Vault | Decision=Deny
+2026-03-08 01:45:38 | User=Yazan | Role=CEO | Action=Enter | Zone=Vault | Decision=Allow
+2026-03-08 04:10:04 | User=Alice | Role=Employee | Action=Enter | Zone=Meeting Hall | Decision=Deny
+2026-03-08 23:37:10 | User=Ben | Role=SecurityManager | Action=Enter | Zone=Vault | Decision=Deny
+2026-03-08 01:28:13 | User=Yazan | Role=CEO | Action=Enter | Zone=Meeting Hall | Decision=Allow
+2026-03-08 08:10:47 | User=Ben | Role=SecurityManager | Action=Enter | Zone=Vault | Decision=Deny
+2026-03-08 03:59:00 | User=Yazan | Role=CEO | Action=Enter | Zone=Office | Decision=Allow
+2026-03-08 23:21:19 | User=Shon | Role=Employee | Action=Enter | Zone=Meeting Hall | Decision=Deny
+2026-03-08 22:29:33 | User=Shon | Role=Employee | Action=Enter | Zone=Office | Decision=Deny
+2026-03-08 09:26:58 | User=Zoey | Role=ProductManager | Action=Enter | Zone=Office | Decision=Deny
+2026-03-08 15:58:42 | User=Zoey | Role=ProductManager | Action=Enter | Zone=Office | Decision=Deny
+2026-03-08 17:26:33 | User=Zoey | Role=ProductManager | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 12:22:32 | User=Shon | Role=Employee | Action=Enter | Zone=Vault | Decision=Deny
+2026-03-08 04:19:30 | User=Alice | Role=Employee | Action=Enter | Zone=Meeting Hall | Decision=Deny
+2026-03-08 16:18:11 | User=Alice | Role=Employee | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 03:21:51 | User=Shon | Role=Employee | Action=Enter | Zone=Meeting Hall | Decision=Deny
+2026-03-08 17:27:01 | User=Zoey | Role=ProductManager | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 13:59:01 | User=Roy | Role=Employee | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 18:36:56 | User=Ben | Role=SecurityManager | Action=Enter | Zone=Office | Decision=Deny
+2026-03-08 05:45:58 | User=Ben | Role=SecurityManager | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 15:23:28 | User=Ben | Role=SecurityManager | Action=Enter | Zone=Vault | Decision=Deny
+2026-03-08 19:27:01 | User=Zoey | Role=ProductManager | Action=Enter | Zone=Office | Decision=Deny
+2026-03-08 13:17:43 | User=Ben | Role=SecurityManager | Action=Enter | Zone=Office | Decision=Deny
+2026-03-08 17:38:13 | User=Roy | Role=Employee | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 06:40:57 | User=Roy | Role=Employee | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 09:11:00 | User=Yazan | Role=CEO | Action=Enter | Zone=Meeting Hall | Decision=Allow
+2026-03-08 04:24:20 | User=Shon | Role=Employee | Action=Enter | Zone=Vault | Decision=Deny
+2026-03-08 01:48:33 | User=Ben | Role=SecurityManager | Action=Enter | Zone=Vault | Decision=Deny
+2026-03-08 12:06:47 | User=Yazan | Role=CEO | Action=Enter | Zone=Meeting Hall | Decision=Allow
+2026-03-08 06:36:59 | User=Yazan | Role=CEO | Action=Enter | Zone=Office | Decision=Allow
+2026-03-08 20:20:20 | User=Ben | Role=SecurityManager | Action=Enter | Zone=Vault | Decision=Deny
+2026-03-08 02:28:32 | User=Zoey | Role=ProductManager | Action=Enter | Zone=Meeting Hall | Decision=Deny
+2026-03-08 18:14:17 | User=Alice | Role=Employee | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 05:49:34 | User=Shon | Role=Employee | Action=Enter | Zone=Vault | Decision=Deny
+2026-03-08 20:28:38 | User=Shon | Role=Employee | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 02:09:35 | User=Shon | Role=Employee | Action=Enter | Zone=Office | Decision=Deny
+2026-03-08 12:38:35 | User=Zoey | Role=ProductManager | Action=Enter | Zone=Vault | Decision=Deny
+2026-03-08 20:30:09 | User=Roy | Role=Employee | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 20:41:15 | User=Shon | Role=Employee | Action=Enter | Zone=Meeting Hall | Decision=Deny
+2026-03-08 12:46:24 | User=Ben | Role=SecurityManager | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 06:59:51 | User=Ben | Role=SecurityManager | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 12:51:04 | User=Ben | Role=SecurityManager | Action=Enter | Zone=Vault | Decision=Deny
+2026-03-08 14:08:41 | User=Yazan | Role=CEO | Action=Enter | Zone=Meeting Hall | Decision=Allow
+2026-03-08 16:17:03 | User=Zoey | Role=ProductManager | Action=Enter | Zone=Meeting Hall | Decision=Deny
+2026-03-08 11:22:14 | User=Alice | Role=Employee | Action=Enter | Zone=Office | Decision=Deny
+2026-03-08 14:12:47 | User=Roy | Role=Employee | Action=Enter | Zone=Meeting Hall | Decision=Deny
+2026-03-08 22:16:24 | User=Shon | Role=Employee | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 02:32:04 | User=Yazan | Role=CEO | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 23:35:08 | User=Yazan | Role=CEO | Action=Enter | Zone=Office | Decision=Allow
+2026-03-08 19:06:31 | User=Zoey | Role=ProductManager | Action=Enter | Zone=Vault | Decision=Deny
+2026-03-08 02:51:01 | User=Yazan | Role=CEO | Action=Enter | Zone=Office | Decision=Allow
+2026-03-08 04:39:02 | User=Ben | Role=SecurityManager | Action=Enter | Zone=Vault | Decision=Deny
+2026-03-08 04:00:13 | User=Roy | Role=Employee | Action=Enter | Zone=Server Room | Decision=Deny
+2026-03-08 20:35:38 | User=Roy | Role=Employee | Action=Enter | Zone=Meeting Hall | Decision=Deny
+2026-03-08 07:13:22 | User=Yazan | Role=CEO | Action=Enter | Zone=Vault | Decision=Allow

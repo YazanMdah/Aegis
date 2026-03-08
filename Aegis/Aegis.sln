@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37012.4
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Aegis.Core", "Aegis.Core\Aegis.Core.csproj", "{A7021B77-291E-4812-A8D9-617173C407BF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Aegis.Rules", "Aegis.Rules\Aegis.Rules.csproj", "{D15B0E6A-30A4-42D7-8BA0-843E05934992}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Aegis.Audit", "Aegis.Audit\Aegis.Audit.csproj", "{61E8B562-8895-4A2F-A5EE-BE49E8F4A0C7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Aegis.Cli", "Aegis.Cli\Aegis.Cli.csproj", "{A9841E33-4ECC-455C-9831-A8CEEBE30798}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A7021B77-291E-4812-A8D9-617173C407BF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A7021B77-291E-4812-A8D9-617173C407BF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A7021B77-291E-4812-A8D9-617173C407BF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A7021B77-291E-4812-A8D9-617173C407BF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D15B0E6A-30A4-42D7-8BA0-843E05934992}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D15B0E6A-30A4-42D7-8BA0-843E05934992}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D15B0E6A-30A4-42D7-8BA0-843E05934992}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D15B0E6A-30A4-42D7-8BA0-843E05934992}.Release|Any CPU.Build.0 = Release|Any CPU
+		{61E8B562-8895-4A2F-A5EE-BE49E8F4A0C7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{61E8B562-8895-4A2F-A5EE-BE49E8F4A0C7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{61E8B562-8895-4A2F-A5EE-BE49E8F4A0C7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{61E8B562-8895-4A2F-A5EE-BE49E8F4A0C7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A9841E33-4ECC-455C-9831-A8CEEBE30798}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A9841E33-4ECC-455C-9831-A8CEEBE30798}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A9841E33-4ECC-455C-9831-A8CEEBE30798}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A9841E33-4ECC-455C-9831-A8CEEBE30798}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {056F5A5C-F09C-4DAF-A8B7-464E3C12902E}
+	EndGlobalSection
+EndGlobal

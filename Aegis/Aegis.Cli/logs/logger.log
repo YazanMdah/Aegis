@@ -1,0 +1,4181 @@
+========== ACCESS EVENT ==========
+Time: 2026-03-08 15:42:20
+
+Request:
+  User: Alice
+  Role: Employee
+  Action: Enter
+  Zone: Office
+
+Security Context:
+  User Clearance: 5
+  Zone Required Clearance: 2
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 11:11:38
+
+Request:
+  User: Roy
+  Role: Employee
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 4
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 01:57:33
+
+Request:
+  User: Yazan
+  Role: CEO
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 10
+  Zone Required Clearance: 0
+
+Final Decision: Allow
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> Allow (CEO override)
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 18:40:03
+
+Request:
+  User: Ben
+  Role: SecurityManager
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 9
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 20:54:02
+
+Request:
+  User: Zoey
+  Role: ProductManager
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 6
+  Zone Required Clearance: 0
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 23:38:54
+
+Request:
+  User: Zoey
+  Role: ProductManager
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 6
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 09:16:30
+
+Request:
+  User: Roy
+  Role: Employee
+  Action: Enter
+  Zone: Office
+
+Security Context:
+  User Clearance: 4
+  Zone Required Clearance: 2
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 10:51:08
+
+Request:
+  User: Ben
+  Role: SecurityManager
+  Action: Enter
+  Zone: Office
+
+Security Context:
+  User Clearance: 9
+  Zone Required Clearance: 2
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 19:10:38
+
+Request:
+  User: Yazan
+  Role: CEO
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 10
+  Zone Required Clearance: 0
+
+Final Decision: Allow
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> Allow (CEO override)
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 17:18:24
+
+Request:
+  User: Shon
+  Role: Employee
+  Action: Enter
+  Zone: Office
+
+Security Context:
+  User Clearance: 2
+  Zone Required Clearance: 2
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 14:19:25
+
+Request:
+  User: Yazan
+  Role: CEO
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 10
+  Zone Required Clearance: 9
+
+Final Decision: Allow
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> Allow (CEO override)
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 02:24:41
+
+Request:
+  User: Alice
+  Role: Employee
+  Action: Enter
+  Zone: Office
+
+Security Context:
+  User Clearance: 5
+  Zone Required Clearance: 2
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> DenySoft (Access outside allowed hours)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 16:04:00
+
+Request:
+  User: Roy
+  Role: Employee
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 4
+  Zone Required Clearance: 0
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 01:21:20
+
+Request:
+  User: Shon
+  Role: Employee
+  Action: Enter
+  Zone: Office
+
+Security Context:
+  User Clearance: 2
+  Zone Required Clearance: 2
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> DenySoft (Access outside allowed hours)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 10:26:31
+
+Request:
+  User: Alice
+  Role: Employee
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 5
+  Zone Required Clearance: 9
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> DenyHard (User clearance (5) is below required level (9))
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 11:39:55
+
+Request:
+  User: Yazan
+  Role: CEO
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 10
+  Zone Required Clearance: 9
+
+Final Decision: Allow
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> Allow (CEO override)
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 19:31:05
+
+Request:
+  User: Zoey
+  Role: ProductManager
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 6
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 03:06:59
+
+Request:
+  User: Ben
+  Role: SecurityManager
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 9
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 10:02:01
+
+Request:
+  User: Yazan
+  Role: CEO
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 10
+  Zone Required Clearance: 9
+
+Final Decision: Allow
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> Allow (CEO override)
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 16:15:45
+
+Request:
+  User: Shon
+  Role: Employee
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 2
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 15:59:44
+
+Request:
+  User: Ben
+  Role: SecurityManager
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 9
+  Zone Required Clearance: 9
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 19:28:09
+
+Request:
+  User: Alice
+  Role: Employee
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 5
+  Zone Required Clearance: 9
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> DenyHard (User clearance (5) is below required level (9))
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 14:54:49
+
+Request:
+  User: Roy
+  Role: Employee
+  Action: Enter
+  Zone: Office
+
+Security Context:
+  User Clearance: 4
+  Zone Required Clearance: 2
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 09:44:29
+
+Request:
+  User: Roy
+  Role: Employee
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 4
+  Zone Required Clearance: 0
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 21:18:24
+
+Request:
+  User: Ben
+  Role: SecurityManager
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 9
+  Zone Required Clearance: 0
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 13:43:02
+
+Request:
+  User: Alice
+  Role: Employee
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 5
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 06:31:03
+
+Request:
+  User: Yazan
+  Role: CEO
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 10
+  Zone Required Clearance: 0
+
+Final Decision: Allow
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> Allow (CEO override)
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 17:27:40
+
+Request:
+  User: Roy
+  Role: Employee
+  Action: Enter
+  Zone: Office
+
+Security Context:
+  User Clearance: 4
+  Zone Required Clearance: 2
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 02:21:07
+
+Request:
+  User: Ben
+  Role: SecurityManager
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 9
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 04:51:15
+
+Request:
+  User: Ben
+  Role: SecurityManager
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 9
+  Zone Required Clearance: 0
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 10:35:34
+
+Request:
+  User: Shon
+  Role: Employee
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 2
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 08:05:17
+
+Request:
+  User: Zoey
+  Role: ProductManager
+  Action: Enter
+  Zone: Office
+
+Security Context:
+  User Clearance: 6
+  Zone Required Clearance: 2
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 11:26:40
+
+Request:
+  User: Yazan
+  Role: CEO
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 10
+  Zone Required Clearance: 0
+
+Final Decision: Allow
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> Allow (CEO override)
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 15:42:47
+
+Request:
+  User: Zoey
+  Role: ProductManager
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 6
+  Zone Required Clearance: 0
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 12:46:51
+
+Request:
+  User: Roy
+  Role: Employee
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 4
+  Zone Required Clearance: 9
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> DenyHard (User clearance (4) is below required level (9))
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 04:56:34
+
+Request:
+  User: Ben
+  Role: SecurityManager
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 9
+  Zone Required Clearance: 0
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 10:11:09
+
+Request:
+  User: Shon
+  Role: Employee
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 2
+  Zone Required Clearance: 9
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> DenyHard (User clearance (2) is below required level (9))
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 04:33:37
+
+Request:
+  User: Roy
+  Role: Employee
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 4
+  Zone Required Clearance: 9
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> DenyHard (User clearance (4) is below required level (9))
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 11:48:54
+
+Request:
+  User: Shon
+  Role: Employee
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 2
+  Zone Required Clearance: 0
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 06:03:56
+
+Request:
+  User: Yazan
+  Role: CEO
+  Action: Enter
+  Zone: Office
+
+Security Context:
+  User Clearance: 10
+  Zone Required Clearance: 2
+
+Final Decision: Allow
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> Allow (CEO override)
+  - Time Window Rule -> DenySoft (Access outside allowed hours)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 02:57:11
+
+Request:
+  User: Roy
+  Role: Employee
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 4
+  Zone Required Clearance: 9
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> DenyHard (User clearance (4) is below required level (9))
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 08:42:46
+
+Request:
+  User: Roy
+  Role: Employee
+  Action: Enter
+  Zone: Office
+
+Security Context:
+  User Clearance: 4
+  Zone Required Clearance: 2
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 03:30:31
+
+Request:
+  User: Roy
+  Role: Employee
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 4
+  Zone Required Clearance: 0
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 21:54:37
+
+Request:
+  User: Shon
+  Role: Employee
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 2
+  Zone Required Clearance: 9
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> DenyHard (User clearance (2) is below required level (9))
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 05:54:23
+
+Request:
+  User: Shon
+  Role: Employee
+  Action: Enter
+  Zone: Office
+
+Security Context:
+  User Clearance: 2
+  Zone Required Clearance: 2
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> DenySoft (Access outside allowed hours)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 12:53:27
+
+Request:
+  User: Alice
+  Role: Employee
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 5
+  Zone Required Clearance: 0
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 09:12:34
+
+Request:
+  User: Alice
+  Role: Employee
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 5
+  Zone Required Clearance: 9
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> DenyHard (User clearance (5) is below required level (9))
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 15:03:32
+
+Request:
+  User: Roy
+  Role: Employee
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 4
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 20:01:45
+
+Request:
+  User: Zoey
+  Role: ProductManager
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 6
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 14:33:45
+
+Request:
+  User: Alice
+  Role: Employee
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 5
+  Zone Required Clearance: 9
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> DenyHard (User clearance (5) is below required level (9))
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 03:54:04
+
+Request:
+  User: Shon
+  Role: Employee
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 2
+  Zone Required Clearance: 9
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> DenyHard (User clearance (2) is below required level (9))
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 20:01:19
+
+Request:
+  User: Yazan
+  Role: CEO
+  Action: Enter
+  Zone: Office
+
+Security Context:
+  User Clearance: 10
+  Zone Required Clearance: 2
+
+Final Decision: Allow
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> Allow (CEO override)
+  - Time Window Rule -> DenySoft (Access outside allowed hours)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 03:44:50
+
+Request:
+  User: Ben
+  Role: SecurityManager
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 9
+  Zone Required Clearance: 0
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 14:28:30
+
+Request:
+  User: Yazan
+  Role: CEO
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 10
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 14:06:37
+
+Request:
+  User: Roy
+  Role: Employee
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 4
+  Zone Required Clearance: 9
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> DenyHard (User clearance (4) is below required level (9))
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 04:08:43
+
+Request:
+  User: Zoey
+  Role: ProductManager
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 6
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 19:31:07
+
+Request:
+  User: Zoey
+  Role: ProductManager
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 6
+  Zone Required Clearance: 9
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> DenyHard (User clearance (6) is below required level (9))
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 10:27:25
+
+Request:
+  User: Shon
+  Role: Employee
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 2
+  Zone Required Clearance: 9
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> DenyHard (User clearance (2) is below required level (9))
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 10:54:24
+
+Request:
+  User: Shon
+  Role: Employee
+  Action: Enter
+  Zone: Office
+
+Security Context:
+  User Clearance: 2
+  Zone Required Clearance: 2
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 12:14:25
+
+Request:
+  User: Zoey
+  Role: ProductManager
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 6
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 03:45:45
+
+Request:
+  User: Shon
+  Role: Employee
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 2
+  Zone Required Clearance: 0
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 09:37:37
+
+Request:
+  User: Yazan
+  Role: CEO
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 10
+  Zone Required Clearance: 0
+
+Final Decision: Allow
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> Allow (CEO override)
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 23:08:27
+
+Request:
+  User: Yazan
+  Role: CEO
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 10
+  Zone Required Clearance: 0
+
+Final Decision: Allow
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> Allow (CEO override)
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 20:42:47
+
+Request:
+  User: Ben
+  Role: SecurityManager
+  Action: Enter
+  Zone: Office
+
+Security Context:
+  User Clearance: 9
+  Zone Required Clearance: 2
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> DenySoft (Access outside allowed hours)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 05:00:13
+
+Request:
+  User: Shon
+  Role: Employee
+  Action: Enter
+  Zone: Office
+
+Security Context:
+  User Clearance: 2
+  Zone Required Clearance: 2
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> DenySoft (Access outside allowed hours)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 21:06:14
+
+Request:
+  User: Zoey
+  Role: ProductManager
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 6
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 18:22:15
+
+Request:
+  User: Roy
+  Role: Employee
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 4
+  Zone Required Clearance: 9
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> DenyHard (User clearance (4) is below required level (9))
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 22:12:12
+
+Request:
+  User: Shon
+  Role: Employee
+  Action: Enter
+  Zone: Office
+
+Security Context:
+  User Clearance: 2
+  Zone Required Clearance: 2
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> DenySoft (Access outside allowed hours)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 13:35:03
+
+Request:
+  User: Roy
+  Role: Employee
+  Action: Enter
+  Zone: Office
+
+Security Context:
+  User Clearance: 4
+  Zone Required Clearance: 2
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 13:37:16
+
+Request:
+  User: Alice
+  Role: Employee
+  Action: Enter
+  Zone: Office
+
+Security Context:
+  User Clearance: 5
+  Zone Required Clearance: 2
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 23:34:08
+
+Request:
+  User: Roy
+  Role: Employee
+  Action: Enter
+  Zone: Office
+
+Security Context:
+  User Clearance: 4
+  Zone Required Clearance: 2
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> DenySoft (Access outside allowed hours)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 09:34:36
+
+Request:
+  User: Yazan
+  Role: CEO
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 10
+  Zone Required Clearance: 0
+
+Final Decision: Allow
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> Allow (CEO override)
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 01:50:09
+
+Request:
+  User: Shon
+  Role: Employee
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 2
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 20:35:36
+
+Request:
+  User: Roy
+  Role: Employee
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 4
+  Zone Required Clearance: 9
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> DenyHard (User clearance (4) is below required level (9))
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 09:25:35
+
+Request:
+  User: Yazan
+  Role: CEO
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 10
+  Zone Required Clearance: 0
+
+Final Decision: Allow
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> Allow (CEO override)
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 03:54:28
+
+Request:
+  User: Alice
+  Role: Employee
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 5
+  Zone Required Clearance: 9
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> DenyHard (User clearance (5) is below required level (9))
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 08:44:06
+
+Request:
+  User: Alice
+  Role: Employee
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 5
+  Zone Required Clearance: 0
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 06:06:37
+
+Request:
+  User: Zoey
+  Role: ProductManager
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 6
+  Zone Required Clearance: 9
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> DenyHard (User clearance (6) is below required level (9))
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 19:50:57
+
+Request:
+  User: Alice
+  Role: Employee
+  Action: Enter
+  Zone: Office
+
+Security Context:
+  User Clearance: 5
+  Zone Required Clearance: 2
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> DenySoft (Access outside allowed hours)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 07:53:14
+
+Request:
+  User: Alice
+  Role: Employee
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 5
+  Zone Required Clearance: 0
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 20:49:24
+
+Request:
+  User: Roy
+  Role: Employee
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 4
+  Zone Required Clearance: 9
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> DenyHard (User clearance (4) is below required level (9))
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 20:57:33
+
+Request:
+  User: Alice
+  Role: Employee
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 5
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 21:50:35
+
+Request:
+  User: Ben
+  Role: SecurityManager
+  Action: Enter
+  Zone: Office
+
+Security Context:
+  User Clearance: 9
+  Zone Required Clearance: 2
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> DenySoft (Access outside allowed hours)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 08:16:27
+
+Request:
+  User: Ben
+  Role: SecurityManager
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 9
+  Zone Required Clearance: 0
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 23:45:37
+
+Request:
+  User: Roy
+  Role: Employee
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 4
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 09:02:49
+
+Request:
+  User: Ben
+  Role: SecurityManager
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 9
+  Zone Required Clearance: 0
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 15:53:41
+
+Request:
+  User: Shon
+  Role: Employee
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 2
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 20:43:34
+
+Request:
+  User: Alice
+  Role: Employee
+  Action: Enter
+  Zone: Office
+
+Security Context:
+  User Clearance: 5
+  Zone Required Clearance: 2
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> DenySoft (Access outside allowed hours)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 17:31:46
+
+Request:
+  User: Roy
+  Role: Employee
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 4
+  Zone Required Clearance: 9
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> DenyHard (User clearance (4) is below required level (9))
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 05:19:38
+
+Request:
+  User: Shon
+  Role: Employee
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 2
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 08:17:13
+
+Request:
+  User: Ben
+  Role: SecurityManager
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 9
+  Zone Required Clearance: 0
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 14:19:00
+
+Request:
+  User: Zoey
+  Role: ProductManager
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 6
+  Zone Required Clearance: 0
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 07:14:56
+
+Request:
+  User: Ben
+  Role: SecurityManager
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 9
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 21:16:49
+
+Request:
+  User: Shon
+  Role: Employee
+  Action: Enter
+  Zone: Office
+
+Security Context:
+  User Clearance: 2
+  Zone Required Clearance: 2
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> DenySoft (Access outside allowed hours)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 10:37:50
+
+Request:
+  User: Yazan
+  Role: CEO
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 10
+  Zone Required Clearance: 0
+
+Final Decision: Allow
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> Allow (CEO override)
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 11:44:32
+
+Request:
+  User: Ben
+  Role: SecurityManager
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 9
+  Zone Required Clearance: 9
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 02:12:05
+
+Request:
+  User: Ben
+  Role: SecurityManager
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 9
+  Zone Required Clearance: 9
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 22:38:23
+
+Request:
+  User: Roy
+  Role: Employee
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 4
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 04:13:20
+
+Request:
+  User: Roy
+  Role: Employee
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 4
+  Zone Required Clearance: 9
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> DenyHard (User clearance (4) is below required level (9))
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 18:17:57
+
+Request:
+  User: Yazan
+  Role: CEO
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 10
+  Zone Required Clearance: 9
+
+Final Decision: Allow
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> Allow (CEO override)
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 05:49:42
+
+Request:
+  User: Shon
+  Role: Employee
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 2
+  Zone Required Clearance: 0
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 15:33:37
+
+Request:
+  User: Yazan
+  Role: CEO
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 10
+  Zone Required Clearance: 9
+
+Final Decision: Allow
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> Allow (CEO override)
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 10:19:20
+
+Request:
+  User: Zoey
+  Role: ProductManager
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 6
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 16:32:30
+
+Request:
+  User: Zoey
+  Role: ProductManager
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 6
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 03:25:25
+
+Request:
+  User: Roy
+  Role: Employee
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 4
+  Zone Required Clearance: 9
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> DenyHard (User clearance (4) is below required level (9))
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 05:05:03
+
+Request:
+  User: Shon
+  Role: Employee
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 2
+  Zone Required Clearance: 0
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 03:14:55
+
+Request:
+  User: Ben
+  Role: SecurityManager
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 9
+  Zone Required Clearance: 0
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 03:50:30
+
+Request:
+  User: Yazan
+  Role: CEO
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 10
+  Zone Required Clearance: 0
+
+Final Decision: Allow
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> Allow (CEO override)
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 23:12:41
+
+Request:
+  User: Yazan
+  Role: CEO
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 10
+  Zone Required Clearance: 0
+
+Final Decision: Allow
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> Allow (CEO override)
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 20:03:20
+
+Request:
+  User: Alice
+  Role: Employee
+  Action: Enter
+  Zone: Office
+
+Security Context:
+  User Clearance: 5
+  Zone Required Clearance: 2
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> DenySoft (Access outside allowed hours)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 19:06:43
+
+Request:
+  User: Zoey
+  Role: ProductManager
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 6
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 10:10:47
+
+Request:
+  User: Alice
+  Role: Employee
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 5
+  Zone Required Clearance: 9
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> DenyHard (User clearance (5) is below required level (9))
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 05:18:20
+
+Request:
+  User: Shon
+  Role: Employee
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 2
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 05:16:23
+
+Request:
+  User: Ben
+  Role: SecurityManager
+  Action: Enter
+  Zone: Office
+
+Security Context:
+  User Clearance: 9
+  Zone Required Clearance: 2
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> DenySoft (Access outside allowed hours)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 06:53:32
+
+Request:
+  User: Zoey
+  Role: ProductManager
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 6
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 08:39:50
+
+Request:
+  User: Roy
+  Role: Employee
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 4
+  Zone Required Clearance: 0
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 00:14:21
+
+Request:
+  User: Zoey
+  Role: ProductManager
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 6
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 02:20:07
+
+Request:
+  User: Ben
+  Role: SecurityManager
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 9
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 12:17:14
+
+Request:
+  User: Shon
+  Role: Employee
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 2
+  Zone Required Clearance: 0
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 04:54:34
+
+Request:
+  User: Roy
+  Role: Employee
+  Action: Enter
+  Zone: Office
+
+Security Context:
+  User Clearance: 4
+  Zone Required Clearance: 2
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> DenySoft (Access outside allowed hours)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 01:57:37
+
+Request:
+  User: Alice
+  Role: Employee
+  Action: Enter
+  Zone: Office
+
+Security Context:
+  User Clearance: 5
+  Zone Required Clearance: 2
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> DenySoft (Access outside allowed hours)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 08:13:50
+
+Request:
+  User: Yazan
+  Role: CEO
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 10
+  Zone Required Clearance: 0
+
+Final Decision: Allow
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> Allow (CEO override)
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 11:23:49
+
+Request:
+  User: Alice
+  Role: Employee
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 5
+  Zone Required Clearance: 0
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 01:30:55
+
+Request:
+  User: Shon
+  Role: Employee
+  Action: Enter
+  Zone: Office
+
+Security Context:
+  User Clearance: 2
+  Zone Required Clearance: 2
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> DenySoft (Access outside allowed hours)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 10:25:47
+
+Request:
+  User: Zoey
+  Role: ProductManager
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 6
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 05:02:25
+
+Request:
+  User: Zoey
+  Role: ProductManager
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 6
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 22:04:25
+
+Request:
+  User: Alice
+  Role: Employee
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 5
+  Zone Required Clearance: 9
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> DenyHard (User clearance (5) is below required level (9))
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 14:21:25
+
+Request:
+  User: Roy
+  Role: Employee
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 4
+  Zone Required Clearance: 0
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 09:50:42
+
+Request:
+  User: Zoey
+  Role: ProductManager
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 6
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 17:44:57
+
+Request:
+  User: Alice
+  Role: Employee
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 5
+  Zone Required Clearance: 9
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> DenyHard (User clearance (5) is below required level (9))
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 15:02:36
+
+Request:
+  User: Alice
+  Role: Employee
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 5
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 13:43:30
+
+Request:
+  User: Roy
+  Role: Employee
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 4
+  Zone Required Clearance: 9
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> DenyHard (User clearance (4) is below required level (9))
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 19:04:37
+
+Request:
+  User: Ben
+  Role: SecurityManager
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 9
+  Zone Required Clearance: 0
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 13:06:22
+
+Request:
+  User: Ben
+  Role: SecurityManager
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 9
+  Zone Required Clearance: 0
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 15:20:27
+
+Request:
+  User: Shon
+  Role: Employee
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 2
+  Zone Required Clearance: 9
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> DenyHard (User clearance (2) is below required level (9))
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 03:44:44
+
+Request:
+  User: Roy
+  Role: Employee
+  Action: Enter
+  Zone: Office
+
+Security Context:
+  User Clearance: 4
+  Zone Required Clearance: 2
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> DenySoft (Access outside allowed hours)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 20:01:45
+
+Request:
+  User: Yazan
+  Role: CEO
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 10
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 19:58:24
+
+Request:
+  User: Zoey
+  Role: ProductManager
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 6
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 17:38:45
+
+Request:
+  User: Yazan
+  Role: CEO
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 10
+  Zone Required Clearance: 9
+
+Final Decision: Allow
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> Allow (CEO override)
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 08:22:11
+
+Request:
+  User: Zoey
+  Role: ProductManager
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 6
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 09:38:42
+
+Request:
+  User: Yazan
+  Role: CEO
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 10
+  Zone Required Clearance: 9
+
+Final Decision: Allow
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> Allow (CEO override)
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 06:12:33
+
+Request:
+  User: Shon
+  Role: Employee
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 2
+  Zone Required Clearance: 0
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 01:15:48
+
+Request:
+  User: Ben
+  Role: SecurityManager
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 9
+  Zone Required Clearance: 0
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 20:39:36
+
+Request:
+  User: Roy
+  Role: Employee
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 4
+  Zone Required Clearance: 9
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> DenyHard (User clearance (4) is below required level (9))
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 06:23:43
+
+Request:
+  User: Roy
+  Role: Employee
+  Action: Enter
+  Zone: Office
+
+Security Context:
+  User Clearance: 4
+  Zone Required Clearance: 2
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> DenySoft (Access outside allowed hours)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 13:05:45
+
+Request:
+  User: Zoey
+  Role: ProductManager
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 6
+  Zone Required Clearance: 9
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> DenyHard (User clearance (6) is below required level (9))
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 01:45:38
+
+Request:
+  User: Yazan
+  Role: CEO
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 10
+  Zone Required Clearance: 9
+
+Final Decision: Allow
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> Allow (CEO override)
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 04:10:04
+
+Request:
+  User: Alice
+  Role: Employee
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 5
+  Zone Required Clearance: 0
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 23:37:10
+
+Request:
+  User: Ben
+  Role: SecurityManager
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 9
+  Zone Required Clearance: 9
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 01:28:13
+
+Request:
+  User: Yazan
+  Role: CEO
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 10
+  Zone Required Clearance: 0
+
+Final Decision: Allow
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> Allow (CEO override)
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 08:10:47
+
+Request:
+  User: Ben
+  Role: SecurityManager
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 9
+  Zone Required Clearance: 9
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 03:59:00
+
+Request:
+  User: Yazan
+  Role: CEO
+  Action: Enter
+  Zone: Office
+
+Security Context:
+  User Clearance: 10
+  Zone Required Clearance: 2
+
+Final Decision: Allow
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> Allow (CEO override)
+  - Time Window Rule -> DenySoft (Access outside allowed hours)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 23:21:19
+
+Request:
+  User: Shon
+  Role: Employee
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 2
+  Zone Required Clearance: 0
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 22:29:33
+
+Request:
+  User: Shon
+  Role: Employee
+  Action: Enter
+  Zone: Office
+
+Security Context:
+  User Clearance: 2
+  Zone Required Clearance: 2
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> DenySoft (Access outside allowed hours)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 09:26:58
+
+Request:
+  User: Zoey
+  Role: ProductManager
+  Action: Enter
+  Zone: Office
+
+Security Context:
+  User Clearance: 6
+  Zone Required Clearance: 2
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 15:58:42
+
+Request:
+  User: Zoey
+  Role: ProductManager
+  Action: Enter
+  Zone: Office
+
+Security Context:
+  User Clearance: 6
+  Zone Required Clearance: 2
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 17:26:33
+
+Request:
+  User: Zoey
+  Role: ProductManager
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 6
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 12:22:32
+
+Request:
+  User: Shon
+  Role: Employee
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 2
+  Zone Required Clearance: 9
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> DenyHard (User clearance (2) is below required level (9))
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 04:19:30
+
+Request:
+  User: Alice
+  Role: Employee
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 5
+  Zone Required Clearance: 0
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 16:18:11
+
+Request:
+  User: Alice
+  Role: Employee
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 5
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 03:21:51
+
+Request:
+  User: Shon
+  Role: Employee
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 2
+  Zone Required Clearance: 0
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 17:27:01
+
+Request:
+  User: Zoey
+  Role: ProductManager
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 6
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 13:59:01
+
+Request:
+  User: Roy
+  Role: Employee
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 4
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 18:36:56
+
+Request:
+  User: Ben
+  Role: SecurityManager
+  Action: Enter
+  Zone: Office
+
+Security Context:
+  User Clearance: 9
+  Zone Required Clearance: 2
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 05:45:58
+
+Request:
+  User: Ben
+  Role: SecurityManager
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 9
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 15:23:28
+
+Request:
+  User: Ben
+  Role: SecurityManager
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 9
+  Zone Required Clearance: 9
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 19:27:01
+
+Request:
+  User: Zoey
+  Role: ProductManager
+  Action: Enter
+  Zone: Office
+
+Security Context:
+  User Clearance: 6
+  Zone Required Clearance: 2
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> DenySoft (Access outside allowed hours)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 13:17:43
+
+Request:
+  User: Ben
+  Role: SecurityManager
+  Action: Enter
+  Zone: Office
+
+Security Context:
+  User Clearance: 9
+  Zone Required Clearance: 2
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 17:38:13
+
+Request:
+  User: Roy
+  Role: Employee
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 4
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 06:40:57
+
+Request:
+  User: Roy
+  Role: Employee
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 4
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 09:11:00
+
+Request:
+  User: Yazan
+  Role: CEO
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 10
+  Zone Required Clearance: 0
+
+Final Decision: Allow
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> Allow (CEO override)
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 04:24:20
+
+Request:
+  User: Shon
+  Role: Employee
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 2
+  Zone Required Clearance: 9
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> DenyHard (User clearance (2) is below required level (9))
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 01:48:33
+
+Request:
+  User: Ben
+  Role: SecurityManager
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 9
+  Zone Required Clearance: 9
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 12:06:47
+
+Request:
+  User: Yazan
+  Role: CEO
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 10
+  Zone Required Clearance: 0
+
+Final Decision: Allow
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> Allow (CEO override)
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 06:36:59
+
+Request:
+  User: Yazan
+  Role: CEO
+  Action: Enter
+  Zone: Office
+
+Security Context:
+  User Clearance: 10
+  Zone Required Clearance: 2
+
+Final Decision: Allow
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> Allow (CEO override)
+  - Time Window Rule -> DenySoft (Access outside allowed hours)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 20:20:20
+
+Request:
+  User: Ben
+  Role: SecurityManager
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 9
+  Zone Required Clearance: 9
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 02:28:32
+
+Request:
+  User: Zoey
+  Role: ProductManager
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 6
+  Zone Required Clearance: 0
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 18:14:17
+
+Request:
+  User: Alice
+  Role: Employee
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 5
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 05:49:34
+
+Request:
+  User: Shon
+  Role: Employee
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 2
+  Zone Required Clearance: 9
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> DenyHard (User clearance (2) is below required level (9))
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 20:28:38
+
+Request:
+  User: Shon
+  Role: Employee
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 2
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 02:09:35
+
+Request:
+  User: Shon
+  Role: Employee
+  Action: Enter
+  Zone: Office
+
+Security Context:
+  User Clearance: 2
+  Zone Required Clearance: 2
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> DenySoft (Access outside allowed hours)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 12:38:35
+
+Request:
+  User: Zoey
+  Role: ProductManager
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 6
+  Zone Required Clearance: 9
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> DenyHard (User clearance (6) is below required level (9))
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 20:30:09
+
+Request:
+  User: Roy
+  Role: Employee
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 4
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 20:41:15
+
+Request:
+  User: Shon
+  Role: Employee
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 2
+  Zone Required Clearance: 0
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 12:46:24
+
+Request:
+  User: Ben
+  Role: SecurityManager
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 9
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 06:59:51
+
+Request:
+  User: Ben
+  Role: SecurityManager
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 9
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 12:51:04
+
+Request:
+  User: Ben
+  Role: SecurityManager
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 9
+  Zone Required Clearance: 9
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 14:08:41
+
+Request:
+  User: Yazan
+  Role: CEO
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 10
+  Zone Required Clearance: 0
+
+Final Decision: Allow
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> Allow (CEO override)
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 16:17:03
+
+Request:
+  User: Zoey
+  Role: ProductManager
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 6
+  Zone Required Clearance: 0
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 11:22:14
+
+Request:
+  User: Alice
+  Role: Employee
+  Action: Enter
+  Zone: Office
+
+Security Context:
+  User Clearance: 5
+  Zone Required Clearance: 2
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 14:12:47
+
+Request:
+  User: Roy
+  Role: Employee
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 4
+  Zone Required Clearance: 0
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 22:16:24
+
+Request:
+  User: Shon
+  Role: Employee
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 2
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 02:32:04
+
+Request:
+  User: Yazan
+  Role: CEO
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 10
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 23:35:08
+
+Request:
+  User: Yazan
+  Role: CEO
+  Action: Enter
+  Zone: Office
+
+Security Context:
+  User Clearance: 10
+  Zone Required Clearance: 2
+
+Final Decision: Allow
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> Allow (CEO override)
+  - Time Window Rule -> DenySoft (Access outside allowed hours)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 19:06:31
+
+Request:
+  User: Zoey
+  Role: ProductManager
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 6
+  Zone Required Clearance: 9
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> DenyHard (User clearance (6) is below required level (9))
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 02:51:01
+
+Request:
+  User: Yazan
+  Role: CEO
+  Action: Enter
+  Zone: Office
+
+Security Context:
+  User Clearance: 10
+  Zone Required Clearance: 2
+
+Final Decision: Allow
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> Allow (CEO override)
+  - Time Window Rule -> DenySoft (Access outside allowed hours)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 04:39:02
+
+Request:
+  User: Ben
+  Role: SecurityManager
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 9
+  Zone Required Clearance: 9
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 04:00:13
+
+Request:
+  User: Roy
+  Role: Employee
+  Action: Enter
+  Zone: Server Room
+
+Security Context:
+  User Clearance: 4
+  Zone Required Clearance: 6
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> DenyHard (Server Room is under an EMERGENCY LOCKDOWN)
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 20:35:38
+
+Request:
+  User: Roy
+  Role: Employee
+  Action: Enter
+  Zone: Meeting Hall
+
+Security Context:
+  User Clearance: 4
+  Zone Required Clearance: 0
+
+Final Decision: Deny
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> None
+  - Time Window Rule -> None
+==================================
+
+========== ACCESS EVENT ==========
+Time: 2026-03-08 07:13:22
+
+Request:
+  User: Yazan
+  Role: CEO
+  Action: Enter
+  Zone: Vault
+
+Security Context:
+  User Clearance: 10
+  Zone Required Clearance: 9
+
+Final Decision: Allow
+
+Trace:
+  - Emergency Lockdown Rule -> None
+  - Clearance Rule -> None
+  - CEO Override Rule -> Allow (CEO override)
+  - Time Window Rule -> None
+==================================
+

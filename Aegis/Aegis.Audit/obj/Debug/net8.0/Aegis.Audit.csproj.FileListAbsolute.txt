@@ -1,0 +1,15 @@
+C:\Users\Owner\Documents\Programming\Aegis\Aegis.Audit\bin\Debug\net8.0\Aegis.Audit.deps.json
+C:\Users\Owner\Documents\Programming\Aegis\Aegis.Audit\bin\Debug\net8.0\Aegis.Audit.dll
+C:\Users\Owner\Documents\Programming\Aegis\Aegis.Audit\bin\Debug\net8.0\Aegis.Audit.pdb
+C:\Users\Owner\Documents\Programming\Aegis\Aegis.Audit\bin\Debug\net8.0\Aegis.Core.dll
+C:\Users\Owner\Documents\Programming\Aegis\Aegis.Audit\bin\Debug\net8.0\Aegis.Core.pdb
+C:\Users\Owner\Documents\Programming\Aegis\Aegis.Audit\obj\Debug\net8.0\Aegis.Audit.csproj.AssemblyReference.cache
+C:\Users\Owner\Documents\Programming\Aegis\Aegis.Audit\obj\Debug\net8.0\Aegis.Audit.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Owner\Documents\Programming\Aegis\Aegis.Audit\obj\Debug\net8.0\Aegis.Audit.AssemblyInfoInputs.cache
+C:\Users\Owner\Documents\Programming\Aegis\Aegis.Audit\obj\Debug\net8.0\Aegis.Audit.AssemblyInfo.cs
+C:\Users\Owner\Documents\Programming\Aegis\Aegis.Audit\obj\Debug\net8.0\Aegis.Audit.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Documents\Programming\Aegis\Aegis.Audit\obj\Debug\net8.0\Aegis.Au.38E9E598.Up2Date
+C:\Users\Owner\Documents\Programming\Aegis\Aegis.Audit\obj\Debug\net8.0\Aegis.Audit.dll
+C:\Users\Owner\Documents\Programming\Aegis\Aegis.Audit\obj\Debug\net8.0\refint\Aegis.Audit.dll
+C:\Users\Owner\Documents\Programming\Aegis\Aegis.Audit\obj\Debug\net8.0\Aegis.Audit.pdb
+C:\Users\Owner\Documents\Programming\Aegis\Aegis.Audit\obj\Debug\net8.0\ref\Aegis.Audit.dll

@@ -1,0 +1,15 @@
+C:\Users\Owner\Documents\Programming\Aegis\Aegis.Rules\bin\Debug\net8.0\Aegis.Rules.deps.json
+C:\Users\Owner\Documents\Programming\Aegis\Aegis.Rules\bin\Debug\net8.0\Aegis.Rules.dll
+C:\Users\Owner\Documents\Programming\Aegis\Aegis.Rules\bin\Debug\net8.0\Aegis.Rules.pdb
+C:\Users\Owner\Documents\Programming\Aegis\Aegis.Rules\bin\Debug\net8.0\Aegis.Core.dll
+C:\Users\Owner\Documents\Programming\Aegis\Aegis.Rules\bin\Debug\net8.0\Aegis.Core.pdb
+C:\Users\Owner\Documents\Programming\Aegis\Aegis.Rules\obj\Debug\net8.0\Aegis.Rules.csproj.AssemblyReference.cache
+C:\Users\Owner\Documents\Programming\Aegis\Aegis.Rules\obj\Debug\net8.0\Aegis.Rules.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Owner\Documents\Programming\Aegis\Aegis.Rules\obj\Debug\net8.0\Aegis.Rules.AssemblyInfoInputs.cache
+C:\Users\Owner\Documents\Programming\Aegis\Aegis.Rules\obj\Debug\net8.0\Aegis.Rules.AssemblyInfo.cs
+C:\Users\Owner\Documents\Programming\Aegis\Aegis.Rules\obj\Debug\net8.0\Aegis.Rules.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Documents\Programming\Aegis\Aegis.Rules\obj\Debug\net8.0\Aegis.Ru.89D1E0FA.Up2Date
+C:\Users\Owner\Documents\Programming\Aegis\Aegis.Rules\obj\Debug\net8.0\Aegis.Rules.dll
+C:\Users\Owner\Documents\Programming\Aegis\Aegis.Rules\obj\Debug\net8.0\refint\Aegis.Rules.dll
+C:\Users\Owner\Documents\Programming\Aegis\Aegis.Rules\obj\Debug\net8.0\Aegis.Rules.pdb
+C:\Users\Owner\Documents\Programming\Aegis\Aegis.Rules\obj\Debug\net8.0\ref\Aegis.Rules.dll

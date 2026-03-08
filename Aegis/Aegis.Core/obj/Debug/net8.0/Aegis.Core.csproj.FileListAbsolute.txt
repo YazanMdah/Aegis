@@ -1,0 +1,11 @@
+C:\Users\Owner\Documents\Programming\Aegis\Aegis.Core\bin\Debug\net8.0\Aegis.Core.deps.json
+C:\Users\Owner\Documents\Programming\Aegis\Aegis.Core\bin\Debug\net8.0\Aegis.Core.dll
+C:\Users\Owner\Documents\Programming\Aegis\Aegis.Core\bin\Debug\net8.0\Aegis.Core.pdb
+C:\Users\Owner\Documents\Programming\Aegis\Aegis.Core\obj\Debug\net8.0\Aegis.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Owner\Documents\Programming\Aegis\Aegis.Core\obj\Debug\net8.0\Aegis.Core.AssemblyInfoInputs.cache
+C:\Users\Owner\Documents\Programming\Aegis\Aegis.Core\obj\Debug\net8.0\Aegis.Core.AssemblyInfo.cs
+C:\Users\Owner\Documents\Programming\Aegis\Aegis.Core\obj\Debug\net8.0\Aegis.Core.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Documents\Programming\Aegis\Aegis.Core\obj\Debug\net8.0\Aegis.Core.dll
+C:\Users\Owner\Documents\Programming\Aegis\Aegis.Core\obj\Debug\net8.0\refint\Aegis.Core.dll
+C:\Users\Owner\Documents\Programming\Aegis\Aegis.Core\obj\Debug\net8.0\Aegis.Core.pdb
+C:\Users\Owner\Documents\Programming\Aegis\Aegis.Core\obj\Debug\net8.0\ref\Aegis.Core.dll
